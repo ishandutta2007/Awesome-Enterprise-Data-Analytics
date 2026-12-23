@@ -1,120 +1,237 @@
 # Awesome-Enterprise-Data-Analytics
 
-# Top Enterprise Data Analytics Ecosystem
-
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
-*Focused on Business Intelligence (BI) & Dashboards, Semantic Layers & Metrics Stores, High-Speed OLAP & MPP SQL Engines, Spreadsheet-Style Cloud Analytics & Self-Service Data Exploration*  
-**Last updated: December 2026**
-
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Enterprise Data Analytics**. These tools empower organizations to model governed business metrics, execute sub-second interactive SQL and OLAP queries across petabyte-scale warehouses and lakehouses, build executive dashboards, explore data via spreadsheet-like interfaces or natural language, and embed white-label analytics into customer-facing products.
-
-**Examples** include Palantir Foundry Analytics & Reporting (Contour/Quiver), Databricks SQL, Snowflake, Tableau, Microsoft Power BI, Google Looker, Sigma Computing, ThoughtSpot, Domo, and Qlik Cloud (the category leaders). 
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, enterprise Business Intelligence & visualization platforms (Apache Superset, Metabase, Lightdash, Redash, Evidence), open-source semantic layers (Cube, MetricFlow/dbt), sub-second OLAP & MPP SQL engines (ClickHouse, StarRocks, Apache Doris, DuckDB, Trino), and reactive analytical notebooks — ideal for analytics engineers, BI architects, data analysts, and CDOs.
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-## Table of Contents
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
-
-## SaaS/Hosted Platforms
-
-- **[Palantir Foundry Analytics & Reporting (Contour & Quiver)](https://palantir.com)**  
-  Point-and-click no-code analytical exploration, time-series modeling, and operational reporting suite built atop Palantir's Ontology with full data lineage and row-level security.
-
-- **[Databricks SQL (with AI/BI Dashboards & Genie)](https://databricks.com)**  
-  Serverless lakehouse data warehouse powered by the C++ vectorized Photon engine delivering high-concurrency BI dashboards, Unity Catalog governance, and natural-language analytics.
-
-- **[Snowflake AI Data Cloud](https://snowflake.com)**  
-  Cloud data platform providing independent multi-cluster virtual warehouses for zero-contention BI concurrency, Snowsight dashboards, and Cortex analytical functions.
-
-- **[Tableau (Salesforce)](https://tableau.com)**  
-  Industry-benchmark visual analytics and Business Intelligence platform renowned for its VizQL drag-and-drop exploration canvas, Tableau Server/Cloud, and enterprise governance.
-
-- **[Microsoft Power BI (Microsoft Fabric)](https://microsoft.com)**  
-  Ubiquitous enterprise BI and reporting suite featuring Power Query ETL, DAX semantic modeling, interactive paginated reports, and deep Microsoft 365 / Copilot integration.
-
-- **[Google Looker & Looker Studio](https://google.com)**  
-  Enterprise BI and embedded analytics platform centered around LookML—a Git-versioned semantic modeling layer ensuring consistent KPI definitions across teams.
-
-- **[Sigma Computing](https://sigmacomputing.com)**  
-  Cloud-native analytics platform offering a familiar spreadsheet interface that compiles formulas directly into live SQL queries against billions of rows in Snowflake, Databricks, and BigQuery.
-
-- **[ThoughtSpot](https://thoughtspot.com)**  
-  AI-powered search and self-service analytics platform enabling business users to ask natural-language questions over cloud data warehouses and generate live drill-down visualizations.
-
-- **[Domo](https://domo.com)**  
-  Cloud-native Business Intelligence and data experience platform uniting 1,000+ pre-built connectors, Magic ETL pipelines, real-time executive cards, and embedded apps.
-
-- **[Qlik Cloud Analytics](https://qlik.com)**  
-  Associative analytics and BI platform enabling users to explore relationships across all data dimensions simultaneously without linear SQL query limitations.
-
-## Open-Source GitHub Projects
-
-- **[Apache Superset (`apache/superset`)](https://github.com)**  
-  Flagship enterprise-ready open-source Business Intelligence and data visualization platform featuring SQL Lab, a lightweight semantic layer, granular RBAC, row-level security, and 40+ chart types.
-
-- **[Metabase (`metabase/metabase`)](https://github.com)**  
-  User-friendly open-source BI and self-service analytics platform allowing non-technical teams to build visual queries, drill-through dashboards, alerts, and embedded charts effortlessly.
-
-- **[Lightdash (`lightdash/lightdash`)](https://github.com)**  
-  Modern open-source Looker alternative built natively for `dbt`—automatically turning `dbt` models, metrics, and YAML definitions into governed self-serve BI dashboards.
-
-- **[Cube (`cube-js/cube`)](https://github.com)**  
-  Leading open-source universal semantic layer and headless BI engine providing centralized metric definitions, pre-aggregations, caching, and REST/GraphQL/SQL APIs for any frontend.
-
-- **[Evidence (`evidence-dev/evidence`)](https://github.com)**  
-  Code-first open-source Business Intelligence framework allowing analysts to build fast, reactive data reports and executive dashboards using Markdown and SQL in Git.
-
-- **[Redash (`getredash/redash`)](https://github.com)**  
-  Lightweight, developer-loved open-source SQL query editor and dashboarding tool supporting 40+ data sources, scheduled query refreshes, parameterized dashboards, and Slack alerts.
-
-- **[ClickHouse (`ClickHouse/ClickHouse`)](https://github.com)**  
-  Blazing-fast open-source column-oriented OLAP database utilizing vectorized SIMD execution to power sub-second interactive analytics and real-time dashboards over billions of rows.
-
-- **[StarRocks (`StarRocks/starrocks`)](https://github.com)**  
-  Next-generation open-source MPP analytical database with a native vectorized engine and cost-based optimizer delivering sub-second multi-table joins directly over Iceberg/Delta lakes.
-
-- **[Apache Doris (`apache/doris`)](https://github.com)**  
-  High-concurrency, easy-to-operate open-source MPP real-time data warehouse supporting vectorized execution, inverted full-text indexes, and federated lakehouse queries.
-
-- **[Trino (`trinodb/trino`)](https://github.com)**  
-  High-concurrency distributed MPP SQL query engine engineered for fast interactive federated analytics across petabyte-scale data lakes and operational databases.
-
-- **[DuckDB (`duckdb/duckdb`)](https://github.com)**  
-  Zero-dependency, vectorized in-process OLAP SQL engine capable of querying Parquet, CSV, JSON, and Iceberg tables at astonishing speed on single nodes or inside browser WebAssembly.
-
-- **[dbt Core (`dbt-labs/dbt-core`) & MetricFlow (`dbt-labs/metricflow`)](https://github.com)**  
-  Industry-standard open-source analytics engineering transformation framework and semantic metric engine enabling version-controlled, tested SQL data models.
-
-- **[Grafana (`grafana/grafana`)](https://github.com)**  
-  Ubiquitous open-source visualization and operational analytics suite supporting 150+ SQL, time-series, and observability data sources with real-time alerting.
-
-- **[Rill (`rilldata/rill`)](https://github.com)**  
-  Fast, operational open-source BI tool powered by DuckDB and ClickHouse that pairs SQL data modeling with instant, sub-second slice-and-dice dimensional dashboards.
-
-- **[Perspective (FINOS / Morgan Stanley)](https://github.com)**  
-  High-performance open-source streaming data visualization and WebAssembly pivot-table engine built in C++ and Rust for interactive financial and enterprise grid analytics.
-
-- **[Graphic Walker (`Kanaries/graphic-walker`)](https://github.com)**  
-  Open-source embeddable visual analytics component providing a Tableau-like drag-and-drop shelf interface for exploratory data visualization inside web apps and notebooks.
-
-- **[Marimo (`marimo-team/marimo`)](https://github.com)**  
-  Modern, reactive open-source Python notebook that eliminates hidden state, runs as pure Git-friendly `.py` scripts, and deploys directly as interactive data web apps.
-
-- **[JupyterLab (`jupyterlab/jupyterlab`)](https://github.com)**  
-  Extensible open-source interactive computing environment widely used for ad-hoc exploratory data analysis, statistical modeling, and collaborative notebooks.
-
-- **[Wren AI (`Canner/WrenAI`)](https://github.com)**  
-  Open-source Generative BI (Text-to-SQL) agent empowering business teams to ask natural-language questions over governed semantic models and generate charts automatically.
-
-- **[NocoDB (`nocodb/nocodb`) & Grist (`gristlabs/grist-core`)](https://github.com)**  
-  Open-source relational spreadsheet-database hybrids combining Python/SQL formulas, pivot tables, granular ACLs, and visual reporting for Sigma/Airtable-style workflows.
-
-### Additional Strong Open-Source Options
-
-- **[Apache Pinot (`apache/pinot`)](https://github.com)** — Realtime distributed OLAP datastore engineered for ultra-low-latency user-facing analytics and high-concurrency dashboarding.
+## Top Enterprise Data Analytics Ecosystem
+
+
+
+**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
+
+*Focused on Business Intelligence (BI) & Dashboards, Semantic Layers & Metrics Stores, High-Speed OLAP & MPP SQL Engines, Spreadsheet-Style Cloud Analytics & Self-Service Data Exploration*  
+
+**Last updated: December 2026**
+
+
+
+This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Enterprise Data Analytics**. These tools empower organizations to model governed business metrics, execute sub-second interactive SQL and OLAP queries across petabyte-scale warehouses and lakehouses, build executive dashboards, explore data via spreadsheet-like interfaces or natural language, and embed white-label analytics into customer-facing products.
+
+
+
+**Examples** include Palantir Foundry Analytics & Reporting (Contour/Quiver), Databricks SQL, Snowflake, Tableau, Microsoft Power BI, Google Looker, Sigma Computing, ThoughtSpot, Domo, and Qlik Cloud (the category leaders). 
+
+
+
+**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, enterprise Business Intelligence & visualization platforms (Apache Superset, Metabase, Lightdash, Redash, Evidence), open-source semantic layers (Cube, MetricFlow/dbt), sub-second OLAP & MPP SQL engines (ClickHouse, StarRocks, Apache Doris, DuckDB, Trino), and reactive analytical notebooks — ideal for analytics engineers, BI architects, data analysts, and CDOs.
+
+
+
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+
+
+## Table of Contents
+
+- [SaaS/Hosted Platforms](#saashosted-platforms)
+
+- [Open-Source GitHub Projects](#open-source-github-projects)
+
+- [How to Contribute](#how-to-contribute)
+
+- [Disclaimer](#disclaimer)
+
+
+
+## SaaS/Hosted Platforms
+
+
+
+- **[Palantir Foundry Analytics & Reporting (Contour & Quiver)](https://palantir.com)**  
+
+  Point-and-click no-code analytical exploration, time-series modeling, and operational reporting suite built atop Palantir's Ontology with full data lineage and row-level security.
+
+
+
+- **[Databricks SQL (with AI/BI Dashboards & Genie)](https://databricks.com)**  
+
+  Serverless lakehouse data warehouse powered by the C++ vectorized Photon engine delivering high-concurrency BI dashboards, Unity Catalog governance, and natural-language analytics.
+
+
+
+- **[Snowflake AI Data Cloud](https://snowflake.com)**  
+
+  Cloud data platform providing independent multi-cluster virtual warehouses for zero-contention BI concurrency, Snowsight dashboards, and Cortex analytical functions.
+
+
+
+- **[Tableau (Salesforce)](https://tableau.com)**  
+
+  Industry-benchmark visual analytics and Business Intelligence platform renowned for its VizQL drag-and-drop exploration canvas, Tableau Server/Cloud, and enterprise governance.
+
+
+
+- **[Microsoft Power BI (Microsoft Fabric)](https://microsoft.com)**  
+
+  Ubiquitous enterprise BI and reporting suite featuring Power Query ETL, DAX semantic modeling, interactive paginated reports, and deep Microsoft 365 / Copilot integration.
+
+
+
+- **[Google Looker & Looker Studio](https://google.com)**  
+
+  Enterprise BI and embedded analytics platform centered around LookML—a Git-versioned semantic modeling layer ensuring consistent KPI definitions across teams.
+
+
+
+- **[Sigma Computing](https://sigmacomputing.com)**  
+
+  Cloud-native analytics platform offering a familiar spreadsheet interface that compiles formulas directly into live SQL queries against billions of rows in Snowflake, Databricks, and BigQuery.
+
+
+
+- **[ThoughtSpot](https://thoughtspot.com)**  
+
+  AI-powered search and self-service analytics platform enabling business users to ask natural-language questions over cloud data warehouses and generate live drill-down visualizations.
+
+
+
+- **[Domo](https://domo.com)**  
+
+  Cloud-native Business Intelligence and data experience platform uniting 1,000+ pre-built connectors, Magic ETL pipelines, real-time executive cards, and embedded apps.
+
+
+
+- **[Qlik Cloud Analytics](https://qlik.com)**  
+
+  Associative analytics and BI platform enabling users to explore relationships across all data dimensions simultaneously without linear SQL query limitations.
+
+
+
+## Open-Source GitHub Projects
+
+
+
+- **[Apache Superset (`apache/superset`)](https://github.com)**  
+
+  Flagship enterprise-ready open-source Business Intelligence and data visualization platform featuring SQL Lab, a lightweight semantic layer, granular RBAC, row-level security, and 40+ chart types.
+
+
+
+- **[Metabase (`metabase/metabase`)](https://github.com)**  
+
+  User-friendly open-source BI and self-service analytics platform allowing non-technical teams to build visual queries, drill-through dashboards, alerts, and embedded charts effortlessly.
+
+
+
+- **[Lightdash (`lightdash/lightdash`)](https://github.com)**  
+
+  Modern open-source Looker alternative built natively for `dbt`—automatically turning `dbt` models, metrics, and YAML definitions into governed self-serve BI dashboards.
+
+
+
+- **[Cube (`cube-js/cube`)](https://github.com)**  
+
+  Leading open-source universal semantic layer and headless BI engine providing centralized metric definitions, pre-aggregations, caching, and REST/GraphQL/SQL APIs for any frontend.
+
+
+
+- **[Evidence (`evidence-dev/evidence`)](https://github.com)**  
+
+  Code-first open-source Business Intelligence framework allowing analysts to build fast, reactive data reports and executive dashboards using Markdown and SQL in Git.
+
+
+
+- **[Redash (`getredash/redash`)](https://github.com)**  
+
+  Lightweight, developer-loved open-source SQL query editor and dashboarding tool supporting 40+ data sources, scheduled query refreshes, parameterized dashboards, and Slack alerts.
+
+
+
+- **[ClickHouse (`ClickHouse/ClickHouse`)](https://github.com)**  
+
+  Blazing-fast open-source column-oriented OLAP database utilizing vectorized SIMD execution to power sub-second interactive analytics and real-time dashboards over billions of rows.
+
+
+
+- **[StarRocks (`StarRocks/starrocks`)](https://github.com)**  
+
+  Next-generation open-source MPP analytical database with a native vectorized engine and cost-based optimizer delivering sub-second multi-table joins directly over Iceberg/Delta lakes.
+
+
+
+- **[Apache Doris (`apache/doris`)](https://github.com)**  
+
+  High-concurrency, easy-to-operate open-source MPP real-time data warehouse supporting vectorized execution, inverted full-text indexes, and federated lakehouse queries.
+
+
+
+- **[Trino (`trinodb/trino`)](https://github.com)**  
+
+  High-concurrency distributed MPP SQL query engine engineered for fast interactive federated analytics across petabyte-scale data lakes and operational databases.
+
+
+
+- **[DuckDB (`duckdb/duckdb`)](https://github.com)**  
+
+  Zero-dependency, vectorized in-process OLAP SQL engine capable of querying Parquet, CSV, JSON, and Iceberg tables at astonishing speed on single nodes or inside browser WebAssembly.
+
+
+
+- **[dbt Core (`dbt-labs/dbt-core`) & MetricFlow (`dbt-labs/metricflow`)](https://github.com)**  
+
+  Industry-standard open-source analytics engineering transformation framework and semantic metric engine enabling version-controlled, tested SQL data models.
+
+
+
+- **[Grafana (`grafana/grafana`)](https://github.com)**  
+
+  Ubiquitous open-source visualization and operational analytics suite supporting 150+ SQL, time-series, and observability data sources with real-time alerting.
+
+
+
+- **[Rill (`rilldata/rill`)](https://github.com)**  
+
+  Fast, operational open-source BI tool powered by DuckDB and ClickHouse that pairs SQL data modeling with instant, sub-second slice-and-dice dimensional dashboards.
+
+
+
+- **[Perspective (FINOS / Morgan Stanley)](https://github.com)**  
+
+  High-performance open-source streaming data visualization and WebAssembly pivot-table engine built in C++ and Rust for interactive financial and enterprise grid analytics.
+
+
+
+- **[Graphic Walker (`Kanaries/graphic-walker`)](https://github.com)**  
+
+  Open-source embeddable visual analytics component providing a Tableau-like drag-and-drop shelf interface for exploratory data visualization inside web apps and notebooks.
+
+
+
+- **[Marimo (`marimo-team/marimo`)](https://github.com)**  
+
+  Modern, reactive open-source Python notebook that eliminates hidden state, runs as pure Git-friendly `.py` scripts, and deploys directly as interactive data web apps.
+
+
+
+- **[JupyterLab (`jupyterlab/jupyterlab`)](https://github.com)**  
+
+  Extensible open-source interactive computing environment widely used for ad-hoc exploratory data analysis, statistical modeling, and collaborative notebooks.
+
+
+
+- **[Wren AI (`Canner/WrenAI`)](https://github.com)**  
+
+  Open-source Generative BI (Text-to-SQL) agent empowering business teams to ask natural-language questions over governed semantic models and generate charts automatically.
+
+
+
+- **[NocoDB (`nocodb/nocodb`) & Grist (`gristlabs/grist-core`)](https://github.com)**  
+
+  Open-source relational spreadsheet-database hybrids combining Python/SQL formulas, pivot tables, granular ACLs, and visual reporting for Sigma/Airtable-style workflows.
+
+
+
+### Additional Strong Open-Source Options
+
+
+
+- **[Apache Pinot (`apache/pinot`)](https://github.com)** — Realtime distributed OLAP datastore engineered for ultra-low-latency user-facing analytics and high-concurrency dashboarding.
+
 - **[Apache Druid (`apache/druid`)](https://github.com)** — High-performance real-time analytics database designed for fast slice-and-dice OLAP queries over streaming event data.
