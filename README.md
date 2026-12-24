@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Data-Analytics/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Data-Analytics?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Data-Analytics/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Data-Analytics?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Data-Analytics/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -59,90 +59,90 @@ This repository tracks notable **SaaS/commercial platforms** and **open-source G
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub star count. Click any star badge to view the repository's stargazers.*
+*Sorted descending by GitHub Stars_Count. Click any Stars_Badge to view the repository's stargazers.*
 
-- **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   Ubiquitous open-source visualization and operational analytics suite supporting 150+ SQL, time-series, and observability data sources with real-time alerting.
 
-- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Flagship enterprise-ready open-source Business Intelligence and data visualization platform featuring SQL Lab, a lightweight semantic layer, granular RBAC, row-level security, and 40+ chart types.
 
-- **[Apache ECharts (`apache/echarts`)](https://github.com/apache/echarts)** [![GitHub stars](https://img.shields.io/github/stars/apache/echarts?style=social&color=white)](https://github.com/apache/echarts/stargazers)  
+- **[Apache ECharts (`apache/echarts`)](https://github.com/apache/echarts)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/echarts?style=social&color=white)](https://github.com/apache/echarts/stargazers)  
   Powerful, enterprise-grade open-source charting and data visualization library supporting interactive dashboards, WebGL rendering, and massive datasets in the browser.
 
-- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source Airtable alternative that turns any relational database (MySQL, PostgreSQL, SQL Server, SQLite) into a smart spreadsheet and collaborative BI workspace.
 
-- **[ClickHouse (`ClickHouse/ClickHouse`)](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse (`ClickHouse/ClickHouse`)](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   Blazing-fast open-source column-oriented OLAP database utilizing vectorized SIMD execution to power sub-second interactive analytics and real-time dashboards over billions of rows.
 
-- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   User-friendly open-source BI and self-service analytics platform allowing non-technical teams to build visual queries, drill-through dashboards, alerts, and embedded charts effortlessly.
 
-- **[Streamlit (`streamlit/streamlit`)](https://github.com/streamlit/streamlit)** [![GitHub stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
+- **[Streamlit (`streamlit/streamlit`)](https://github.com/streamlit/streamlit)** [![GitHub_Stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
   Popular open-source Python framework for rapidly building and sharing interactive data apps, analytical dashboards, and ML/BI tools.
 
-- **[DuckDB (`duckdb/duckdb`)](https://github.com/duckdb/duckdb)** [![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
+- **[DuckDB (`duckdb/duckdb`)](https://github.com/duckdb/duckdb)** [![GitHub_Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
   Zero-dependency, vectorized in-process OLAP SQL engine capable of querying Parquet, CSV, JSON, and Iceberg tables at astonishing speed on single nodes or inside browser WebAssembly.
 
-- **[Polars (`pola-rs/polars`)](https://github.com/pola-rs/polars)** [![GitHub stars](https://img.shields.io/github/stars/pola-rs/polars?style=social&color=white)](https://github.com/pola-rs/polars/stargazers)  
+- **[Polars (`pola-rs/polars`)](https://github.com/pola-rs/polars)** [![GitHub_Stars](https://img.shields.io/github/stars/pola-rs/polars?style=social&color=white)](https://github.com/pola-rs/polars/stargazers)  
   Lightning-fast multi-threaded DataFrame and analytical query engine written in Rust with Python, R, and SQL bindings for high-performance data processing.
 
-- **[Redash (`getredash/redash`)](https://github.com/getredash/redash)** [![GitHub stars](https://img.shields.io/github/stars/getredash/redash?style=social&color=white)](https://github.com/getredash/redash/stargazers)  
+- **[Redash (`getredash/redash`)](https://github.com/getredash/redash)** [![GitHub_Stars](https://img.shields.io/github/stars/getredash/redash?style=social&color=white)](https://github.com/getredash/redash/stargazers)  
   Lightweight, developer-loved open-source SQL query editor and dashboarding tool supporting 40+ data sources, scheduled query refreshes, parameterized dashboards, and Slack alerts.
 
-- **[Marimo (`marimo-team/marimo`)](https://github.com/marimo-team/marimo)** [![GitHub stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
+- **[Marimo (`marimo-team/marimo`)](https://github.com/marimo-team/marimo)** [![GitHub_Stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
   Modern, reactive open-source Python notebook that eliminates hidden state, runs as pure Git-friendly `.py` scripts, and deploys directly as interactive data web apps.
 
-- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub_Stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
   Leading open-source universal semantic layer and headless BI engine providing centralized metric definitions, pre-aggregations, caching, and REST/GraphQL/SQL APIs for any frontend.
 
-- **[Wren AI (`Canner/WrenAI`)](https://github.com/Canner/WrenAI)** [![GitHub stars](https://img.shields.io/github/stars/Canner/WrenAI?style=social&color=white)](https://github.com/Canner/WrenAI/stargazers)  
+- **[Wren AI (`Canner/WrenAI`)](https://github.com/Canner/WrenAI)** [![GitHub_Stars](https://img.shields.io/github/stars/Canner/WrenAI?style=social&color=white)](https://github.com/Canner/WrenAI/stargazers)  
   Open-source Generative BI (Text-to-SQL) agent empowering business teams to ask natural-language questions over governed semantic models and generate charts automatically.
 
-- **[Presto (`prestodb/presto`)](https://github.com/prestodb/presto)** [![GitHub stars](https://img.shields.io/github/stars/prestodb/presto?style=social&color=white)](https://github.com/prestodb/presto/stargazers)  
+- **[Presto (`prestodb/presto`)](https://github.com/prestodb/presto)** [![GitHub_Stars](https://img.shields.io/github/stars/prestodb/presto?style=social&color=white)](https://github.com/prestodb/presto/stargazers)  
   Distributed SQL query engine engineered for running fast, interactive analytical queries against data sources of all sizes, from gigabytes to petabytes.
 
-- **[Apache Doris (`apache/doris`)](https://github.com/apache/doris)** [![GitHub stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
+- **[Apache Doris (`apache/doris`)](https://github.com/apache/doris)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
   High-concurrency, easy-to-operate open-source MPP real-time data warehouse supporting vectorized execution, inverted full-text indexes, and federated lakehouse queries.
 
-- **[JupyterLab (`jupyterlab/jupyterlab`)](https://github.com/jupyterlab/jupyterlab)** [![GitHub stars](https://img.shields.io/github/stars/jupyterlab/jupyterlab?style=social&color=white)](https://github.com/jupyterlab/jupyterlab/stargazers)  
+- **[JupyterLab (`jupyterlab/jupyterlab`)](https://github.com/jupyterlab/jupyterlab)** [![GitHub_Stars](https://img.shields.io/github/stars/jupyterlab/jupyterlab?style=social&color=white)](https://github.com/jupyterlab/jupyterlab/stargazers)  
   Extensible open-source interactive computing environment widely used for ad-hoc exploratory data analysis, statistical modeling, and collaborative notebooks.
 
-- **[dbt Core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+- **[dbt Core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub_Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
   Industry-standard open-source analytics engineering transformation framework enabling version-controlled, tested, and documented SQL data models.
 
-- **[Apache Druid (`apache/druid`)](https://github.com/apache/druid)** [![GitHub stars](https://img.shields.io/github/stars/apache/druid?style=social&color=white)](https://github.com/apache/druid/stargazers)  
+- **[Apache Druid (`apache/druid`)](https://github.com/apache/druid)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/druid?style=social&color=white)](https://github.com/apache/druid/stargazers)  
   High-performance real-time analytics database designed for fast slice-and-dice OLAP queries over streaming event data.
 
-- **[Trino (`trinodb/trino`)](https://github.com/trinodb/trino)** [![GitHub stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
+- **[Trino (`trinodb/trino`)](https://github.com/trinodb/trino)** [![GitHub_Stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
   High-concurrency distributed MPP SQL query engine engineered for fast interactive federated analytics across petabyte-scale data lakes and operational databases.
 
-- **[StarRocks (`StarRocks/starrocks`)](https://github.com/StarRocks/starrocks)** [![GitHub stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
+- **[StarRocks (`StarRocks/starrocks`)](https://github.com/StarRocks/starrocks)** [![GitHub_Stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
   Next-generation open-source MPP analytical database with a native vectorized engine and cost-based optimizer delivering sub-second multi-table joins directly over Iceberg/Delta lakes.
 
-- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
+- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub_Stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
   Open-source relational spreadsheet-database hybrid combining Python formulas, pivot tables, granular ACLs, and visual reporting for Sigma/Airtable-style workflows.
 
-- **[Perspective (`finos/perspective`)](https://github.com/finos/perspective)** [![GitHub stars](https://img.shields.io/github/stars/finos/perspective?style=social&color=white)](https://github.com/finos/perspective/stargazers)  
+- **[Perspective (`finos/perspective`)](https://github.com/finos/perspective)** [![GitHub_Stars](https://img.shields.io/github/stars/finos/perspective?style=social&color=white)](https://github.com/finos/perspective/stargazers)  
   High-performance open-source streaming data visualization and WebAssembly pivot-table engine built in C++ and Rust for interactive financial and enterprise grid analytics.
 
-- **[Evidence (`evidence-dev/evidence`)](https://github.com/evidence-dev/evidence)** [![GitHub stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
+- **[Evidence (`evidence-dev/evidence`)](https://github.com/evidence-dev/evidence)** [![GitHub_Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
   Code-first open-source Business Intelligence framework allowing analysts to build fast, reactive data reports and executive dashboards using Markdown and SQL in Git.
 
-- **[Lightdash (`lightdash/lightdash`)](https://github.com/lightdash/lightdash)** [![GitHub stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
+- **[Lightdash (`lightdash/lightdash`)](https://github.com/lightdash/lightdash)** [![GitHub_Stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
   Modern open-source Looker alternative built natively for `dbt`—automatically turning `dbt` models, metrics, and YAML definitions into governed self-serve BI dashboards.
 
-- **[Apache Pinot (`apache/pinot`)](https://github.com/apache/pinot)** [![GitHub stars](https://img.shields.io/github/stars/apache/pinot?style=social&color=white)](https://github.com/apache/pinot/stargazers)  
+- **[Apache Pinot (`apache/pinot`)](https://github.com/apache/pinot)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/pinot?style=social&color=white)](https://github.com/apache/pinot/stargazers)  
   Realtime distributed OLAP datastore engineered for ultra-low-latency user-facing analytics and high-concurrency dashboarding.
 
-- **[Graphic Walker (`Kanaries/graphic-walker`)](https://github.com/Kanaries/graphic-walker)** [![GitHub stars](https://img.shields.io/github/stars/Kanaries/graphic-walker?style=social&color=white)](https://github.com/Kanaries/graphic-walker/stargazers)  
+- **[Graphic Walker (`Kanaries/graphic-walker`)](https://github.com/Kanaries/graphic-walker)** [![GitHub_Stars](https://img.shields.io/github/stars/Kanaries/graphic-walker?style=social&color=white)](https://github.com/Kanaries/graphic-walker/stargazers)  
   Open-source embeddable visual analytics component providing a Tableau-like drag-and-drop shelf interface for exploratory data visualization inside web apps and notebooks.
 
-- **[Rill (`rilldata/rill`)](https://github.com/rilldata/rill)** [![GitHub stars](https://img.shields.io/github/stars/rilldata/rill?style=social&color=white)](https://github.com/rilldata/rill/stargazers)  
+- **[Rill (`rilldata/rill`)](https://github.com/rilldata/rill)** [![GitHub_Stars](https://img.shields.io/github/stars/rilldata/rill?style=social&color=white)](https://github.com/rilldata/rill/stargazers)  
   Fast, operational open-source BI tool powered by DuckDB and ClickHouse that pairs SQL data modeling with instant, sub-second slice-and-dice dimensional dashboards.
 
-- **[MetricFlow (`dbt-labs/metricflow`)](https://github.com/dbt-labs/metricflow)** [![GitHub stars](https://img.shields.io/github/stars/dbt-labs/metricflow?style=social&color=white)](https://github.com/dbt-labs/metricflow/stargazers)  
+- **[MetricFlow (`dbt-labs/metricflow`)](https://github.com/dbt-labs/metricflow)** [![GitHub_Stars](https://img.shields.io/github/stars/dbt-labs/metricflow?style=social&color=white)](https://github.com/dbt-labs/metricflow/stargazers)  
   Open-source semantic layer and metric engine powering `dbt`—enabling centralized, consistent metric definitions and SQL generation across BI tools.
 
 ---
@@ -172,3 +172,12 @@ Thank you for exploring **Awesome Enterprise Data Analytics**! If you find this 
 ## ⚠️ Disclaimer
 
 All trademarks, product names, and company logos are the property of their respective owners. Pricing, valuation, and free-tier details are provided for informational purposes and may change over time—always verify with the official vendor documentation.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Enterprise-Data-Analytics&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Enterprise-Data-Analytics_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Enterprise-Data-Analytics_growth.svg">
+  </picture>
+</a>
